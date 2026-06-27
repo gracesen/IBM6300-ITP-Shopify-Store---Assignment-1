@@ -1,0 +1,76 @@
+---
+title: "ITP-Shopify Store - Assignment 1 - Shopify Orientation and Admin Exploration"
+author: "Grace Sen"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+# Store Name and Concept
+
+## Store Name
+
+Harvest Haven
+
+## Store Concept
+
+Harvest Haven is an online farm market that offers fresh produce, locally sourced food products, and customizable gift baskets. The goal of the store is to provide customers with high-quality seasonal products while supporting local farms. I chose this concept because it reflects the experience of shopping at a neighborhood farm market while providing the convenience of online ordering.
+
+# Target Customer
+
+My target customers are adults between the ages of 25 and 55 who enjoy fresh food, healthy lifestyles, and supporting local businesses. They are likely to shop online for seasonal produce, specialty food products, and thoughtful gifts for family and friends. These customers value quality, convenience, and products that are unique or locally sourced.
+
+# Product Category Plan
+
+Harvest Haven will include the following product categories:
+
+-   Fresh Produce
+
+<!-- -->
+
+-   Gift Baskets
+
+-   Honey, Jams, and Spreads
+
+-   Seasonal Fruits
+
+-   Farm Gift Items
+
+These categories provide a good balance between everyday grocery items and specialty products that encourage repeat purchases throughout the year.
+
+# Initial Shopify Setup
+
+## Shopify Admin Area
+
+> The screenshot below shows my Shopify Admin dashboard with the products that I added to my practice store.
+
+![](images/ss1.png)
+
+## Selected Theme
+
+> I selected the **Drive** theme because it has a clean and modern design. The layout is simple to navigate and places emphasis on product images.
+
+![](images/ss2.png)
+
+## Homepage Draft
+
+> I customized the homepage by adding featured products and organizing the layout to highlight some of the store's main offerings. My goal was to create a welcoming homepage that immediately introduces visitors to the products available in Harvest Haven.
+
+![](images/ss3.png)
+
+# Connection to CPP Farm Store
+
+Creating Harvest Haven helped me think about how an online store can improve the customer experience for CPP Farm Store. Organizing products into clear categories, highlighting seasonal items, and featuring customizable gift baskets could make it easier for customers to browse and shop online. Working with Shopify also showed me how product organization, homepage design, and visual presentation can support an effective omnichannel retail strategy for CPP Farm Store.
+
+# Appendix
+
+GitHub Repo:\
+GitHub Pages:
